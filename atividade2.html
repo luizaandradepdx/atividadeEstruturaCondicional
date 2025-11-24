@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <center><title>Atividade Prática JavaScript</title></center>  
+  <script>
+    // Questão 1: Metros para centímetros
+    function questao1() {
+      let metros = Number(prompt("Digite o valor em metros:"));
+      let centimetros = metros * 100;
+      alert(metros + " metros = " + centimetros + " centímetros");
+    }
+
+    // Questão 2: Área do quadrado e dobro da área
+    function questao2() {
+      let lado = Number(prompt("Digite o lado do quadrado:"));
+      let area = lado * lado;
+      let dobro = area * 2;
+      alert("Área: " + area + " | Dobro da área: " + dobro);
+    }
+
+    // Questão 3: Salário mensal
+    function questao3() {
+      let valorHora = Number(prompt("Quanto você ganha por hora?"));
+      let horasMes = Number(prompt("Quantas horas você trabalhou no mês?"));
+      let salario = valorHora * horasMes;
+      alert("Seu salário no mês é R$ " + salario.toFixed(2));
+    }
+
+    // Questão 4: Fahrenheit para Celsius
+    function questao4() {
+      let fahrenheit = Number(prompt("Digite a temperatura em Fahrenheit:"));
+      let celsius = (5 * (fahrenheit - 32)) / 9;
+      alert("Temperatura em Celsius: " + celsius.toFixed(2) + "°C");
+    }
+
+    // Questão 5: Operações com dois inteiros e um real
+    function questao5() {
+      let inteiro1 = Number(prompt("Digite o primeiro número inteiro:"));
+      let inteiro2 = Number(prompt("Digite o segundo número inteiro:"));
+      let real = Number(prompt("Digite um número real:"));
+
+      let a = (2 * inteiro1) * (inteiro2 / 2);
+      let b = (3 * inteiro1) + real;
+      let c = Math.pow(real, 3);
+
+      alert("a) Produto do dobro do primeiro com metade do segundo: " + a.toFixed(2) +
+            "\nb) Soma do triplo do primeiro com o terceiro: " + b.toFixed(2) +
+            "\nc) Terceiro elevado ao cubo: " + c.toFixed(2));
+    }
+
+    // Questão 6: Peso ideal pela altura
+    function questao6() {
+      let altura = Number(prompt("Digite sua altura em metros (ex: 1.75):"));
+      let pesoIdeal = (72.7 * altura) - 58;
+      alert("Seu peso ideal é: " + pesoIdeal.toFixed(2) + " kg");
+    }
+
+    // Questão 7: Área do círculo
+    function questao7() {
+      let raio = Number(prompt("Digite o raio do círculo:"));
+      let area = Math.PI * Math.pow(raio, 2);
+      alert("Área do círculo: " + area.toFixed(2));
+    }
+
+    // Questão 8: Média de 4 notas
+    function questao8() {
+      let nota1 = Number(prompt("Digite a primeira nota:"));
+      let nota2 = Number(prompt("Digite a segunda nota:"));
+      let nota3 = Number(prompt("Digite a terceira nota:"));
+      let nota4 = Number(prompt("Digite a quarta nota:"));
+      let media = (nota1 + nota2 + nota3 + nota4) / 4;
+      alert("Média das notas: " + media.toFixed(2));
+    }
+
+    // Questão 9: Soma de dois números
+    function questao9() {
+      let num1 = Number(prompt("Digite o primeiro número:"));
+      let num2 = Number(prompt("Digite o segundo número:"));
+      let soma = num1 + num2;
+      alert("Soma: " + soma);
+    }
+
+    // Questão 10: Área do círculo (repetida da 7)
+    function questao10() {
+      let raio = Number(prompt("Digite o raio do círculo:"));
+      let area = Math.PI * Math.pow(raio, 2);
+      alert("Área do círculo: " + area.toFixed(2));
+    }
+  </script>
+</head>
+<body>
+  <h1>Atividade Prática JavaScript</h1>
+  <ol>
+    <li><button onclick="questao1()">Questão 1</button></li>
+    <br><br>
+    <li><button onclick="questao2()">Questão 2</button></li>
+      <br><br>
+    <li><button onclick="questao3()">Questão 3</button></li>
+    <br><br>
+    <li><button onclick="questao4()">Questão 4</button></li>
+    <br><br>
+    <li><button onclick="questao5()">Questão 5</button></li>
+    <br><br>    
+    <li><button onclick="questao6()">Questão 6</button></li>
+    <br><br>
+    <li><button onclick="questao7()">Questão 7</button></li>
+    <br><br>
+    <li><button onclick="questao8()">Questão 8</button></li>    
+    <br><br>
+    <li><button onclick="questao9()">Questão 9</button></li>    
+    <br><br>
+    <li><button onclick="questao10()">Questão 10</button></li>
+      <br><br>
+  </ol>
+</body>
+</html>
